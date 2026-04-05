@@ -1,0 +1,512 @@
+/* ══════════════════════════════════════════════════════════
+   responsive.css  — adaptive styles for ALL pages
+   Підключати ОСТАННІМ після всіх інших CSS файлів.
+
+   Breakpoints (від найбільшого до найменшого):
+   1024px → 768px → 640px → 480px → 400px → 320px
+   ══════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────
+   ≤ 1024px  (small laptop / large tablet)
+   ───────────────────────────────────────── */
+@media (max-width: 1024px) {
+
+  /* Header: switch to hamburger */
+  .header-right {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    height: 600px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+    padding: 0 40px;
+  }
+
+  /* Icon strip */
+  .icon-strip {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .icon-strip-inner {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .icon-item {
+    width: calc(25% - 20px);
+  }
+
+  /* Vision / Mission */
+  .vision-grid,
+  .mission-grid {
+    gap: 40px;
+  }
+
+  /* Activities */
+  .activities-grid {
+    gap: 28px;
+  }
+
+  /* Tomato / cucumber listing — breeding grid (cucumber border color in cucumber_all.css) */
+  .breeding-grid {
+    grid-template-columns: 1fr;
+    gap: 32px 0;
+  }
+
+  .tomato-main .breeding-col {
+    border-bottom: 1px solid #e0dada;
+    padding-bottom: 28px;
+  }
+
+  .tomato-main .breeding-col:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .cucumber-main .breeding-col {
+    border-bottom: 1px solid #c8e6c9;
+    padding-bottom: 28px;
+  }
+
+  .cucumber-main .breeding-col:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  /* Product grid (listing pages) */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Tomato one — layout */
+  .one-product-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .one-media {
+    order: -1;
+  }
+
+  /* Contact form */
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Footer */
+  .footer-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+}
+
+/* ─────────────────────────────────────────
+   ≤ 768px  (tablet / large phone)
+   ───────────────────────────────────────── */
+@media (max-width: 768px) {
+
+  /* Hero */
+  .hero {
+    height: 480px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+    padding: 0 24px;
+  }
+
+  /* Icon strip */
+  .icon-item {
+    width: calc(33% - 16px);
+  }
+
+  /* Vision / Mission: single column */
+  .vision-grid,
+  .mission-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .mission-image {
+    order: -1;
+  }
+
+  .vision-text p,
+  .mission-text p {
+    max-width: 100%;
+  }
+
+  .vision-text h2,
+  .mission-text h2,
+  .activities-header h2 {
+    font-size: 32px;
+  }
+
+  /* Section gaps */
+  .section-vision-mission {
+    padding: 60px 0;
+  }
+
+  .section-vision-mission .section-inner {
+    gap: 60px;
+  }
+
+  /* Activities: single column */
+  .activities-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  /* Tomato / cucumber listing */
+  .tomato-hero,
+  .cucumber-hero {
+    height: 220px;
+  }
+
+  .tomato-page-title,
+  .cucumber-page-title {
+    font-size: 28px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  /* Tomato one */
+  .one-product-name,
+  .one-product-type {
+    font-size: 28px;
+  }
+
+  .one-traits-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Contact */
+  .contact-hero {
+    height: 200px;
+  }
+
+  .contact-title {
+    font-size: 28px;
+  }
+
+  /* Footer */
+  .footer-top {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .footer-top-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-social {
+    position: static;
+  }
+
+  .footer-bottom {
+    height: auto;
+    padding: 14px 0;
+  }
+}
+
+/* ─────────────────────────────────────────
+   ≤ 640px  (medium phone)
+   ───────────────────────────────────────── */
+@media (max-width: 640px) {
+
+  /* Hero */
+  .hero {
+    height: 420px;
+  }
+
+  .hero-title {
+    font-size: 26px;
+  }
+
+  /* Section typography */
+  .vision-text h2,
+  .mission-text h2,
+  .activities-header h2 {
+    font-size: 26px;
+  }
+
+  .section-inner {
+    padding: 0 20px;
+  }
+
+  /* Tomato / cucumber listing */
+  .tomato-content-inner,
+  .cucumber-content-inner {
+    padding: 0 20px;
+  }
+
+  .tomato-page-title,
+  .cucumber-page-title {
+    font-size: 22px;
+  }
+
+  .tomato-intro p,
+  .cucumber-intro p {
+    font-size: 14px;
+  }
+
+  /* Tomato one */
+  .one-content-inner {
+    padding: 0 20px;
+  }
+
+  .one-product-name,
+  .one-product-type {
+    font-size: 22px;
+  }
+
+  .one-traits-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Contact */
+  .contact-content-inner {
+    padding: 0 20px;
+  }
+
+  .contact-title {
+    font-size: 22px;
+  }
+
+  .contact-submit-row {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+/* ─────────────────────────────────────────
+   ≤ 480px  (small phone, iPhone 6/7/8)
+   ───────────────────────────────────────── */
+@media (max-width: 480px) {
+
+  /* Hero */
+  .hero {
+    height: 360px;
+  }
+
+  .hero-title {
+    font-size: 22px;
+    padding: 0 16px;
+  }
+
+  .btn-primary {
+    padding: 12px 28px;
+    font-size: 12px;
+  }
+
+  /* Icon strip: 2 per row */
+  .icon-item {
+    width: calc(50% - 14px);
+  }
+
+  /* Typography */
+  .vision-text h2,
+  .mission-text h2,
+  .activities-header h2 {
+    font-size: 22px;
+  }
+
+  /* Product grid: single column */
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tomato one */
+  .one-product-name,
+  .one-product-type {
+    font-size: 20px;
+  }
+
+  /* Contact */
+  .contact-hero {
+    height: 160px;
+  }
+
+  .contact-title {
+    font-size: 20px;
+  }
+
+  /* Footer nav smaller */
+  .footer-nav a {
+    font-size: 11px;
+  }
+
+  .footer-nav ul {
+    gap: 10px 14px;
+  }
+}
+
+/* ─────────────────────────────────────────
+   ≤ 400px  (small phones)
+   ───────────────────────────────────────── */
+@media (max-width: 400px) {
+
+  /* Hero */
+  .hero {
+    height: 320px;
+  }
+
+  .hero-title {
+    font-size: 19px;
+  }
+
+  /* Section inner padding */
+  .section-inner,
+  .tomato-content-inner,
+  .cucumber-content-inner,
+  .one-content-inner,
+  .contact-content-inner {
+    padding: 0 14px;
+  }
+
+  /* Typography */
+  .vision-text h2,
+  .mission-text h2,
+  .activities-header h2 {
+    font-size: 20px;
+  }
+
+  .tomato-page-title,
+  .cucumber-page-title,
+  .contact-title {
+    font-size: 18px;
+  }
+
+  .one-product-name,
+  .one-product-type {
+    font-size: 18px;
+  }
+
+  /* Icon strip: still 2 per row but smaller */
+  .icon-item {
+    width: calc(50% - 10px);
+  }
+
+  .icon-item img {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Footer */
+  .footer-nav a {
+    font-size: 10px;
+  }
+}
+
+/* ─────────────────────────────────────────
+   ≤ 320px  (iPhone 4 / very small)
+   ───────────────────────────────────────── */
+@media (max-width: 320px) {
+
+  /* Logo smaller */
+  .logo img {
+    height: 44px;
+  }
+
+  /* Hero */
+  .hero {
+    height: 280px;
+  }
+
+  .hero-title {
+    font-size: 16px;
+    padding: 0 12px;
+  }
+
+  .btn-primary {
+    padding: 10px 20px;
+    font-size: 11px;
+  }
+
+  /* Icon strip: 2 per row, tiny */
+  .icon-item {
+    width: calc(50% - 8px);
+  }
+
+  .icon-item span {
+    font-size: 10px;
+  }
+
+  .icon-item img {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Typography */
+  .vision-text h2,
+  .mission-text h2,
+  .activities-header h2 {
+    font-size: 18px;
+  }
+
+  .vision-text p,
+  .mission-text p {
+    font-size: 13px;
+  }
+
+  .tomato-page-title,
+  .cucumber-page-title,
+  .contact-title,
+  .one-product-name,
+  .one-product-type {
+    font-size: 16px;
+  }
+
+  /* Padding */
+  .section-inner,
+  .tomato-content-inner,
+  .cucumber-content-inner,
+  .one-content-inner,
+  .contact-content-inner {
+    padding: 0 12px;
+  }
+
+  /* Tomato / cucumber listing hero */
+  .tomato-hero,
+  .cucumber-hero {
+    height: 160px;
+  }
+
+  /* Contact hero */
+  .contact-hero {
+    height: 130px;
+  }
+
+  /* Footer */
+  .footer-nav ul {
+    gap: 8px 10px;
+  }
+
+  .footer-nav a {
+    font-size: 9px;
+  }
+
+  .social-link {
+    width: 26px;
+    height: 26px;
+  }
+}

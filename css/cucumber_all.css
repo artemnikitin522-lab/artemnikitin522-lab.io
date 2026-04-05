@@ -1,0 +1,45 @@
+/* ══════════════════════════════════════════
+   cucumber_all.css — cucumber listing theme only
+   (load after product_category.css)
+   ══════════════════════════════════════════ */
+
+.cucumber-main {
+  background: #e4f0e8;
+}
+
+.cucumber-blockquote {
+  position: relative;
+  padding: 14px 24px;
+  font-family: var(--font-primary);
+  font-size: var(--fs-base);
+  color: var(--color-dark);
+  line-height: 1.7;
+  background: rgba(46 125 79 / 0.08);
+  margin: 10px 0 40px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cucumber-blockquote::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--color-accent);
+  border-radius: 0;
+}
+
+.cucumber-main .breeding-grid {
+  border-top: 1px solid #b2d4bc;
+  border-bottom: 1px solid #b2d4bc;
+}
+
+.cucumber-main .product-card {
+  border-color: #b2d4bc;
+}
+
+.cucumber-main .product-card-img-wrap {
+  background: #c4dfc9;
+}

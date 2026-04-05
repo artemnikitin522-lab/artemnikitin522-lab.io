@@ -1,0 +1,187 @@
+/* ══════════════════════════════════════════
+   product_category.css
+   Общие стили для страниц-листингов (tomato_all, cucumber_all)
+   и страниц одного товара (tomato_one, cucumber_one).
+   ══════════════════════════════════════════ */
+
+/* ═══════════════════════════════════
+   LISTING PAGE — tomato_all / cucumber_all
+   ═══════════════════════════════════ */
+
+/* ── Hero banner ── */
+.tomato-hero,
+.cucumber-hero {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+}
+
+.tomato-hero-bg,
+.cucumber-hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+}
+
+/* ── Main content wrapper ── */
+.tomato-main,
+.cucumber-main {
+  padding: 52px 0 80px;
+}
+
+.tomato-content-inner,
+.cucumber-content-inner {
+  max-width: var(--container-inner);
+  margin: 0 auto;
+  padding: 0 var(--container-pad);
+}
+
+/* ── Page title ── */
+.tomato-page-title,
+.cucumber-page-title {
+  font-family: var(--font-primary);
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+
+/* ── Intro text block ── */
+.tomato-intro,
+.cucumber-intro {
+  margin-bottom: 32px;
+}
+
+.tomato-intro p,
+.cucumber-intro p {
+  font-family: var(--font-primary);
+  font-size: var(--fs-small);
+  color: var(--color-dark);
+  line-height: 1.75;
+  margin-bottom: 12px;
+  max-width: 760px;
+}
+
+.tomato-intro p:last-child,
+.cucumber-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Breeding 3-column grid ── */
+.breeding-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 40px;
+  padding: 28px 0;
+  margin-bottom: 32px;
+}
+
+.breeding-col {
+  padding: 0 8px;
+}
+
+.breeding-col-title {
+  font-family: var(--font-primary);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.breeding-divider {
+  border: none;
+  border-top: 1px solid rgba(28 48 40 / 0.2);
+  margin-bottom: 12px;
+}
+
+.breeding-col p {
+  font-family: var(--font-primary);
+  font-size: var(--fs-small);
+  color: var(--color-dark);
+  line-height: 1.7;
+}
+
+.breeding-col p strong {
+  font-weight: 700;
+}
+
+/* ── Product card grid ── */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 18px rgba(0 0 0 / 0.10);
+  transform: translateY(-3px);
+}
+
+.product-card-img-wrap {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #eee;
+}
+
+.product-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.product-card:hover .product-card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.product-card-name {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: var(--color-dark);
+  padding: 12px 14px 4px;
+  line-height: 1.4;
+  transition: color var(--transition);
+}
+
+.product-card-name:hover {
+  color: var(--color-accent);
+}
+
+.product-card-desc {
+  font-family: var(--font-primary);
+  font-size: 12px;
+  color: var(--color-accent);
+  padding: 0 14px 14px;
+  line-height: 1.5;
+}
+
+/* ═══════════════════════════════════
+   SINGLE PRODUCT PAGE — tomato_one / cucumber_one
+   ═══════════════════════════════════ */
+
+/* Медиа-колонка (правая) */
+.one-media {
+  display: flex;
+  flex-direction: column;
+}

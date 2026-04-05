@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Roboto Slab";
+  src: url("../assets/fonts/RobotoSlab-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ── Green Rebrand Palette ── */
+  --color-accent:          #2e7d4f;   /* deep emerald — primary brand */
+  --color-accent-hover:    #1b5e36;   /* darker emerald for hover */
+  --color-accent-light:    #a8d5b5;   /* mint tint for subtle fills */
+  --color-dark:            #1c3028;   /* very dark forest green (replaces dark navy) */
+  --color-footer-top:      #153323;   /* deep forest for footer bar */
+  --color-footer-bottom:   #0f2419;   /* near-black forest for footer bottom */
+  --color-bg-activities:   #e8f0eb;   /* pale sage for activities section */
+  --color-bg-vm:           #f2f7f4;   /* barely-green for vision/mission bg */
+  --color-white:           #ffffff;
+
+  /* Typography — single font family used project-wide */
+  --font-primary: "Roboto Slab", serif;
+
+  /* Font sizes */
+  --fs-hero:   64px;
+  --fs-h2:     48px;
+  --fs-h3:     24px;
+  --fs-large:  20px;
+  --fs-medium: 18px;
+  --fs-base:   16px;
+  --fs-small:  14px;
+
+  /* Layout */
+  --container-inner: 1200px;
+  --container-pad:   40px;
+
+  /* Spacing */
+  --section-gap-lg: 100px;
+
+  /* Component heights */
+  --hero-height:         850px;
+  --icon-strip-height:   190px;
+  --footer-top-height:    76px;
+  --footer-bottom-height: 51px;
+
+  /* Transitions */
+  --transition: 0.25s ease;
+}
